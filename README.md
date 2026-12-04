@@ -64,7 +64,7 @@ Status: In development.
 
 A property discovery platform designed to help users find houses and rental properties through location-based search.
 
-Status: Planned development.
+Status: Planned development
 
 ---
 🛠️ Technology Stack
